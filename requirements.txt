@@ -1,0 +1,10 @@
+requests
+feedparser
+beautifulsoup4
+pypdf
+python-dotenv
+loguru
+praw
+telethon
+pytest
+pytest-mock
