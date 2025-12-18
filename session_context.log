@@ -1,0 +1,14 @@
+[SESSION START: 2025-12-18]
+Project: AutoCTI RAG (Automated Cyber Threat Intelligence & Risk Assessment)
+Goal: Build a Hybrid RAG framework to aggregate Formal Reports (Gold Stream) and Social OSINT (Signal Stream).
+
+Current State:
+- Directory structure created (src/core, ingestion, processing, storage, analysis, api).
+- Architecture defined: Modular Monolith.
+- Documentation:
+    - docs/ARCHITECTURE.md: Mermaid diagrams (System Overview, Sequence).
+    - DEVELOPMENT_PLAN.md: 5-Phase implementation roadmap.
+
+Next Steps:
+1. Initialize the Python environment (Poetry/Pipenv).
+2. Begin Phase 1: Implement Gold Stream Ingestion (RSS Scraper).
